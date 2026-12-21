@@ -3,8 +3,8 @@
         {"username": "xxxxxxxxxx",
         "password": "xxxxxxxxx",
         "time": ["12:30","21:30"],
-        "roomid":"13502",
-        "seatid":["237"],
+        "roomid":"13485",
+        "seatid":["308"],
         "daysofweek": ["Monday" , "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
     }
     ]
